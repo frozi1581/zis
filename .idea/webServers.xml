@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="676d1dbc-66da-458a-a937-5be5582c113d" name="annur-server" url="http://annur.aplikasi-masjid.com">
+        <fileTransfer rootFolder="/wwwroot/php5rozi/masjidannur" accessType="SFTP" host="10.3.1.77" port="22" sshConfigId="7f35cefd-3fee-4845-959d-61cc62a5d570" sshConfig="root@10.3.1.77:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
